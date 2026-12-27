@@ -9,7 +9,7 @@ plugins {
     id("org.sonarqube") version "latest.release"
     id("jacoco")
     id("groovy") 
-    id("io.micronaut.application") version "4.6.1"
+    id("io.micronaut.application") version "5.1.0"
     id("com.gradleup.shadow") version "8.3.9"
 }
 
